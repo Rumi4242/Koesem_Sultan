@@ -14,7 +14,8 @@ run/
 *.mrpack
 
 # NIEMALS hochladen: Configs mit API-Schluesseln
-config/
+/config/
+run/config/
 koesem_sultan.json
 *.env
 .env*
