@@ -1,0 +1,11 @@
+{
+  "entity.koesem_sultan.koesem_sultan": "Kösem Sultan",
+  "item.koesem_sultan.sultan_stab": "Stab der Valide Sultan",
+  "item.koesem_sultan.sultan_siegel": "Siegel der Kösem Sultan",
+  "koesem_sultan.msg.summoned": "Kösem Sultan ist erschienen. Sie folgt dir, mein Pascha.",
+  "koesem_sultan.msg.waiting": "Kösem Sultan wartet hier.",
+  "koesem_sultan.msg.following": "Kösem Sultan folgt dir.",
+  "koesem_sultan.msg.called": "Kösem Sultan kommt zu dir.",
+  "koesem_sultan.msg.not_found": "Deine Kösem Sultan ist nicht geladen. Benutze das Siegel erneut.",
+  "koesem_sultan.msg.no_key": "Kösem Sultan schweigt noch: Trag einen kostenlosen Gemini-Schlüssel (aistudio.google.com/apikey) in config/koesem_sultan.json ein und lade mit /koesem reload neu."
+}

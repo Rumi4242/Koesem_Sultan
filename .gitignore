@@ -1,0 +1,20 @@
+# Build
+build/
+.gradle/
+out/
+run/
+*.iml
+.idea/
+.vscode/
+
+# Fertige Dateien gehoeren in "Releases", nicht ins Repo
+*.jar
+!gradle/wrapper/gradle-wrapper.jar
+*.zip
+*.mrpack
+
+# NIEMALS hochladen: Configs mit API-Schluesseln
+config/
+koesem_sultan.json
+*.env
+.env*

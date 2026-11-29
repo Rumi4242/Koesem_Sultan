@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "koesem_sultan",
+  "version": "${version}",
+  "name": "Kösem Sultan",
+  "description": "Kösem Sultan als Begleiterin: folgt dir, geht mit ihrem Stab und spricht per Simple Voice Chat mit dir und deiner Gruppe.",
+  "authors": ["Mert Özkemik"],
+  "license": "MIT",
+  "icon": "assets/koesem_sultan/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.koesemsultan.KoesemMod"],
+    "client": ["com.koesemsultan.client.KoesemClient"],
+    "voicechat": ["com.koesemsultan.voice.KoesemVoicePlugin"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*",
+    "voicechat": "*"
+  }
+}

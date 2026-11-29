@@ -1,0 +1,11 @@
+{
+  "entity.koesem_sultan.koesem_sultan": "Kösem Sultan",
+  "item.koesem_sultan.sultan_stab": "Valide Sultan'ın Asası",
+  "item.koesem_sultan.sultan_siegel": "Kösem Sultan'ın Mührü",
+  "koesem_sultan.msg.summoned": "Kösem Sultan geldi. Seni takip ediyor, Paşam.",
+  "koesem_sultan.msg.waiting": "Kösem Sultan burada bekliyor.",
+  "koesem_sultan.msg.following": "Kösem Sultan seni takip ediyor.",
+  "koesem_sultan.msg.called": "Kösem Sultan yanına geliyor.",
+  "koesem_sultan.msg.not_found": "Kösem Sultan yüklü değil. Mührü tekrar kullan.",
+  "koesem_sultan.msg.no_key": "Kösem Sultan henüz konuşamıyor: config/koesem_sultan.json dosyasına ücretsiz bir Gemini anahtarı (aistudio.google.com/apikey) gir ve /koesem reload yaz."
+}
